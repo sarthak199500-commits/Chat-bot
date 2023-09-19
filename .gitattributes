@@ -53,3 +53,4 @@ saved_model/**/* filter=lfs diff=lfs merge=lfs -text
 *.jpg filter=lfs diff=lfs merge=lfs -text
 *.jpeg filter=lfs diff=lfs merge=lfs -text
 *.webp filter=lfs diff=lfs merge=lfs -text
+Bitext_Sample_Customer_Support_Training_Dataset_27K_responses-v11.csv filter=lfs diff=lfs merge=lfs -text
