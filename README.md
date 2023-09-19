@@ -1,3 +1,26 @@
+---
+license: cdla-sharing-1.0
+task_categories:
+- question-answering
+- table-question-answering
+language:
+- en
+tags:
+- question-answering
+- llm
+- chatbot
+- costumer-support
+- conversional-ai
+- generative-ai
+- natural-language-understanding
+- fine-tuning
+- Retail
+pretty_name: >-
+  Bitext - Customer Service Tagged Training Dataset for LLM-based Virtual
+  Assistants
+size_categories:
+- 10K<n<100K
+---
 # Bitext - Customer Service Tagged Training Dataset for LLM-based Virtual Assistants
 
 ## Overview
