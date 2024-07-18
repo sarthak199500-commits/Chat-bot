@@ -9,7 +9,7 @@ tags:
 - question-answering
 - llm
 - chatbot
-- costumer-support
+- customer-support
 - conversional-ai
 - generative-ai
 - natural-language-understanding
@@ -209,4 +209,4 @@ Y - Code switching
 
 ---
 
-(c) Bitext Innovations, 2023
+(c) Bitext Innovations, 2024
